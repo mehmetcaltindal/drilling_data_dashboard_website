@@ -1,0 +1,37 @@
+# Virtual environments and dependencies
+bin/
+lib/
+lib64/
+include/
+share/
+etc/
+pyvenv.cfg
+
+#Notebooks
+data_explanation.ipynb
+
+# data files
+data/*
+
+# Environment files
+.env
+.env.*
+
+*.pkl
+venv/*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
