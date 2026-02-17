@@ -1,7 +1,6 @@
 from tracemalloc import start
 from sqlalchemy import Column, Integer, Float, DateTime, String, ForeignKey, Index, UniqueConstraint
 from sqlalchemy.orm import relationship, mapped_column
-from streamlit import connection
 from app.database.database import Base
 
 
